@@ -1,0 +1,599 @@
+<!doctype html>
+<html lang="zh-Hant-TW"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>職涯六站地圖｜石頭哥工具箱</title><meta name="description" content="從履歷、面試到職涯中期的倦怠，選一站讀石頭哥在 1111 人力銀行寫的職涯專欄。">
+<style>:root{--c:#17604a}
+*{box-sizing:border-box;min-width:0}
+:root{--line:#dcdedb;--ink:#202522;--muted:#535d59;--wash:color-mix(in srgb,var(--c) 5%,white);--serif:Georgia,"Noto Serif TC","Songti TC","PMingLiU",serif;scroll-padding-top:24px}
+body{margin:0;color:var(--ink);font:16px/1.8 "PingFang TC","Microsoft JhengHei",system-ui,sans-serif;overflow-wrap:anywhere}
+a{color:var(--c);text-underline-offset:.28em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+button,input{font:inherit;color:inherit}
+button,summary{cursor:pointer}
+:focus-visible{outline:3px solid #c67e0d;outline-offset:4px}
+.wrap{width:min(1120px,89%);margin:auto}
+.mast,.brand,.flex,.btn,.foot,.prompt-head,summary,.hero,.line,.quick{display:flex;align-items:center;gap:16px}
+.mast,.foot,.prompt-head,.line{justify-content:space-between}
+.mast{padding:15px 0;border-bottom:1px solid var(--line)}
+.mast a,.btn,.foot a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+.mast a{color:var(--ink);font-weight:700}.mast a:hover,.foot a:hover{color:var(--c);text-decoration:underline}
+.brand{font-size:19px;letter-spacing:.06em;gap:10px}.brand svg{color:var(--c);width:38px}
+.meta,.eyebrow,.num,.figlabel{font:600 13px/1.4 Consolas,monospace;letter-spacing:.1em;color:var(--c)}
+.eyebrow{display:flex;align-items:center;gap:13px;margin-bottom:20px;font-size:14px}
+.eyebrow:before{content:"";width:30px;height:2px;background:currentColor}
+.hero{padding:clamp(34px,4.3vw,68px) 0;justify-content:space-between;gap:4%}
+.intro{flex:1}.art{width:44%;color:var(--c);position:relative;text-align:center}
+.art svg{display:block;width:100%}
+.figlabel{font-weight:400;letter-spacing:.14em;display:block;margin-top:10px}
+h1,h2,h3,p,pre,figure{margin:0}
+h1{line-height:1.24;font-size:clamp(38px,4.9vw,68px);letter-spacing:-.035em;text-wrap:balance}
+.academic h1,.academic h2{font-family:var(--serif);letter-spacing:.015em}
+h1 span{color:var(--c)}h2{font-size:clamp(24px,3vw,34px);line-height:1.36}h3{line-height:1.5;font-size:21px}
+.lead{font-size:clamp(17px,1.55vw,20px);line-height:1.85;color:var(--muted);margin:20px 0 26px;max-width:28em;text-wrap:pretty}
+.flex,.foot,.quick{flex-wrap:wrap;gap:10px 18px}
+.btn{font-weight:700;justify-content:center;gap:10px;line-height:1.45;color:white;background:var(--c);border:1px solid var(--c);min-height:48px;padding:11px 20px;border-radius:8px;transition:box-shadow .2s,transform .2s,background .2s}
+.academic .btn,.academic input{border-radius:3px}
+.btn:hover{box-shadow:0 6px 16px #0002;transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}.btn svg{width:19px;flex:none}
+.btn.alt{color:var(--c);background:#fff}.btn.alt:hover{background:var(--wash)}
+.btn.done{background:#184b39;color:white;border-color:#184b39}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--c);padding:28px 0;list-style:none;margin:0}
+.steps li{padding:0 26px;border-left:1px solid var(--line);display:flex;align-items:flex-start;gap:16px}
+.steps li:first-child{padding-left:0;border:0}.steps li:last-child{padding-right:0}
+.steps b{font:italic 34px/1.1 Georgia;color:var(--c)}
+.steps strong{display:block;margin-bottom:4px;color:var(--ink);font-size:19px}
+.steps div,.desc{color:var(--muted)}
+.block{margin:clamp(38px,5vw,72px) 0}
+.line{margin-bottom:22px;flex-wrap:wrap}
+.line .meta{margin-bottom:8px}
+.row{border-top:1px solid var(--line);padding:19px 0;display:grid;align-items:center;gap:12px;grid-template-columns:44px 1fr auto}
+.row:last-child,.fold:last-child{border-bottom:1px solid var(--line)}
+.row h3{margin-bottom:3px}.row .desc{max-width:39em}
+.row .num,.fold .num{font:italic 25px/1.3 Georgia}
+.example{padding:clamp(23px,4vw,46px);background:var(--wash);border-left:4px solid var(--c)}
+.example p{margin:12px 0;max-width:49em}
+.example .flex a,.quick a{min-height:44px;display:inline-flex;align-items:center}
+.fold{border-top:1px solid var(--line);scroll-margin-top:8px}
+summary{list-style:none;padding:22px 0;gap:22px;line-height:1.45}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:27px;color:var(--c);margin-left:auto;transition:transform .25s}
+[open]>summary::after{transform:rotate(45deg)}
+summary strong{font-size:20px}summary:hover strong,[open]>summary strong{color:var(--c)}
+summary .desc{display:block;margin-top:6px}
+.prompt{background:var(--wash);padding:20px 24px;margin:0 0 22px;border-radius:8px}
+.prompt-head{flex-wrap:wrap;gap:8px}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;margin-top:14px;border-top:1px solid var(--line);padding-top:14px}
+.prompt a{display:inline-flex;align-items:center;min-height:44px;margin-top:10px}
+.foot{padding:30px 0 52px;border-top:1px solid var(--line);color:var(--muted)}
+.foot .license{flex-basis:100%;font-size:14px}
+.search{background:var(--wash);border:1px solid var(--c);color:var(--ink);padding:14px 18px;width:100%;border-radius:8px}
+.quick{margin:14px 0 20px}
+.quick button,.quick a{min-height:44px;background:transparent;border:1px solid var(--line);padding:7px 14px;color:var(--c);text-decoration:none;border-radius:7px}
+.quick button:hover,.quick a:hover{border-color:var(--c)}
+dialog{width:min(580px,90%);border:0;padding:28px;border-radius:12px}
+dialog::backdrop{background:#101414aa}textarea{width:100%;height:36vh;margin:15px 0;font:inherit}
+video,img{max-width:100%;display:block}
+@media(max-width:900px){.steps li{padding:0 14px;gap:10px}.steps b{font-size:25px}.hero{gap:2%}.art{width:40%}}
+@media(max-width:740px){
+.wrap{width:89.5%}.mast{padding:8px 0}.mast a{font-size:15px}.mast .brand{font-size:17px}.brand svg{width:32px}
+.hero{display:block;padding:32px 0 20px}.eyebrow{margin-bottom:14px;font-size:13px}.art{width:min(95%,340px);margin:18px auto 0}.academic .art{width:min(69%,260px)}.figlabel{font-size:11px;margin-top:2px}
+.lead{margin:13px 0 19px;line-height:1.7}.flex,.quick{gap:9px}.btn{padding:10px 14px}
+.steps{display:block;padding:8px 0}.steps li{padding:14px 0;border:0;gap:16px}.steps strong{font-size:18px;margin:0}.steps b{min-width:32px}.steps li+li{border-top:1px solid var(--line)}
+.row{grid-template-columns:28px 1fr}.row .btn{grid-column:2;justify-self:start}
+summary{align-items:baseline;gap:12px;padding:17px 0}summary strong{font-size:18px}summary .num{font-size:21px}
+.prompt{padding:16px}.prompt-head strong{width:100%}.foot{gap:6px 14px}.foot .license{margin-top:10px}
+}
+@media(prefers-reduced-motion:no-preference){
+html{scroll-behavior:smooth}
+[open]>.prompt,.appear{animation:show .32s ease-out}
+@keyframes show{from{opacity:0;transform:translateY(7px)}}
+.moving{transition:transform .5s cubic-bezier(.22,1,.36,1);transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.moving .float{animation:drift 4.5s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateY(-10px)}}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.steps b,.num{flex:none;white-space:nowrap}.steps div{flex:1}.studio h1{font-family:"Microsoft JhengHei",system-ui,sans-serif}
+@media(max-width:740px){.row{grid-template-columns:34px 1fr}}
+.backtop:not([hidden]){display:grid;place-items:center;position:fixed;bottom:20px;right:12px;border-radius:50%;background:var(--c);color:white;width:44px;height:44px;font-size:22px;text-decoration:none;box-shadow:0 3px 12px #0002;z-index:3}
+@media(max-width:740px){.backtop:not([hidden]){bottom:8px;right:6px}}
+
+@media(prefers-reduced-motion:no-preference){
+ .trail{stroke-dasharray:650;animation:trace 1.65s cubic-bezier(.3,.65,.4,1) both}
+ .moving:hover .trail{animation:retrace 1.25s ease-out}
+ @keyframes trace{from{stroke-dashoffset:650}}
+ @keyframes retrace{from{stroke-dashoffset:650}}
+ .typing{animation:typing 1.9s ease-in-out 2}
+ .typing:nth-last-child(2){animation-delay:.18s}
+ .typing:last-child{animation-delay:.36s}
+ @keyframes typing{0%,60%,100%{opacity:1}30%{opacity:.27;transform:translateY(-6px)}}
+}
+table{border-collapse:collapse;width:100%;text-align:left}
+th,td{padding:10px;border-bottom:1px solid var(--line)}th{color:var(--c);background:var(--wash)}
+.tbl{overflow:auto;max-height:56vh;margin-top:20px}th{position:sticky;top:0;background:#ebf3f0}
+tr:hover{background:var(--wash)}
+.article-item{padding:16px 18px;border-top:1px solid #fff;background:var(--wash)}
+.article-item a{font-size:18px;font-weight:700;display:inline-block;padding:6px 0;min-height:44px}
+.article-item p{color:var(--muted)}.tag{font:14px Consolas,monospace;margin-right:10px;color:var(--c)}
+.station-body{padding-bottom:18px;--primary:var(--c)}
+.station-body table{min-width:710px}.station-body{overflow:auto}
+</style></head>
+<body class="studio" id="top"><div class="wrap">
+<nav class="mast"><a class="brand" href="https://whocare-lab.github.io/animation-lab/toolbox/"><svg viewBox="0 0 48 42" fill="currentColor" aria-hidden="true"><path d="M4 32Q7 22 21 24T44 31Q49 42 21 40T4 32M5 19Q-1 9 16 9T33 18Q32 23 17 22T5 19M20 5Q22 -3 35 2T39 10Z"/></svg>石頭哥工具箱</a><a href="https://github.com/whocare-lab/half_book_true_story">GitHub ↗</a></nav>
+<main><header class="hero"><div class="intro"><div class="eyebrow">職場　/　半本真人故事書</div><h1>職涯六站地圖</h1>
+<p class="lead">從履歷、面試到職涯中期的倦怠，選一站讀石頭哥在 1111 人力銀行寫的職涯專欄。</p><div class="flex"><a class="btn " href="#guide">選一站閱讀 <span aria-hidden="true">↓</span></a><button aria-live="polite" class="btn alt" data-copy="mapurl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M15 5V3H3V15H5"/></svg>複製原版連結</button><span hidden id="mapurl">https://whocare-lab.github.io/half_book_true_story/half_book_true_story.html</span></div></div>
+<div class="art"><div class="moving"><svg viewBox="0 0 520 400" aria-hidden="true"><defs><pattern id="dots" width="14" height="14" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.5" fill="currentColor"/></pattern><filter id="blur" x="-50%" width="200%" y="-150%" height="400%"><feGaussianBlur stdDeviation="14"/></filter></defs><circle cx="269" cy="197" r="174" fill="#e8f6ee"/><circle cx="269" cy="197" r="191" fill="none" stroke="currentColor" opacity=".35" stroke-dasharray="3 6"/><ellipse cx="249" cy="331" rx="150" ry="17" opacity=".18" filter="url(#blur)"/><g opacity=".33"><rect x="40" y="93" width="97" height="88" rx="0" fill="url(#dots)"/><rect x="405" y="236" width="75" height="90" rx="0" fill="url(#dots)"/></g><path d="M165.99,169.07L442.13,169.07 332.27,305.38 56.13,305.38Z" fill="#fffdeb" stroke="#fffdeb" stroke-width="1"/><path d="M56.13,305.38L332.27,305.38 337.07,318.67 60.93,318.67Z" fill="#17604a" stroke="#17604a" stroke-width="1"/><path d="M442.13,169.07L332.27,305.38 337.07,318.67 446.93,182.36Z" fill="#122d2a" stroke="#122d2a" stroke-width="1"/><g transform="matrix(0.8419 -0.0000 -0.4484 0.5564 165.6851 168.2367)"><path d="M0 72H93V0M94 235V180H262V240M205 0V87H328M0 145H42V235" fill="none" stroke="#caddcd" stroke-width="14"/><path d="M-1 214 Q70 210 117 124 T327 50" fill="none" stroke="#88cfdb" stroke-width="30"/><path d="M30 54H113V166H218V91H279" fill="none" stroke="#122d2a" class="trail" stroke-width="7"/><circle cx="30" cy="54" r="11" fill="#122d2a"/><circle cx="30" cy="54" r="6" fill="#ffb836"/><circle cx="113" cy="54" r="11" fill="#122d2a"/><circle cx="113" cy="54" r="6" fill="#ffb836"/><circle cx="113" cy="166" r="11" fill="#122d2a"/><circle cx="113" cy="166" r="6" fill="#ffb836"/><circle cx="218" cy="166" r="11" fill="#122d2a"/><circle cx="218" cy="166" r="6" fill="#ffb836"/><circle cx="218" cy="91" r="11" fill="#122d2a"/><circle cx="218" cy="91" r="6" fill="#ffb836"/><circle cx="279" cy="91" r="11" fill="#122d2a"/><circle cx="279" cy="91" r="6" fill="#ffb836"/></g><g transform="translate(166.73,198.28) scale(0.7)"><g class="float"><path d="M0 -8Q-55 -68 -55 -105A55 55 0 1 1 55 -105 Q55 -68 0 -8" fill="#122d2a" stroke="none" stroke-width="1"/><path d="M-7 -8Q-62 -68 -62 -105A55 55 0 1 1 48 -105 Q48 -68 -7 -8" fill="#17604a" stroke="none" stroke-width="1"/><circle cx="-7" cy="-105" r="24" fill="#122d2a"/><circle cx="-3" cy="-102" r="19" fill="#fffdeb"/></g></g><g transform="translate(359.77,218.87) scale(1)"><g class="float"><path d="M0 -8Q-55 -68 -55 -105A55 55 0 1 1 55 -105 Q55 -68 0 -8" fill="#122d2a" stroke="none" stroke-width="1"/><path d="M-7 -8Q-62 -68 -62 -105A55 55 0 1 1 48 -105 Q48 -68 -7 -8" fill="#ff674d" stroke="none" stroke-width="1"/><circle cx="-7" cy="-105" r="24" fill="#122d2a"/><circle cx="-3" cy="-102" r="19" fill="#fffdeb"/></g></g></svg></div></div></header>
+<ol class="steps"><li><b>01</b><div><strong>選一個情境</strong>例如正在猶豫第一份工作該怎麼選。</div></li><li><b>02</b><div><strong>展開文章</strong>讀一句摘要，點標題前往原文。</div></li><li><b>03</b><div><strong>對照職缺</strong>從附錄查看六種 QA 工作與適合科系。</div></li></ol>
+<section id="guide" class="block"><div class="line"><div><div class="meta">講座延伸閱讀</div><h2>你走到哪一站？</h2></div></div><div class="quick"><a href="#s0" data-jump>開場</a><a href="#s1" data-jump>求職</a><a href="#s2" data-jump>選工作</a><a href="#s3" data-jump>前三年</a><a href="#s4" data-jump>倦怠</a><a href="#s5" data-jump>AI 世代</a><a href="#s6" data-jump>QA 職缺</a></div><details id="s0" class="fold" open><summary><span class="num">00</span><span><strong>開場｜木匠的兒子，為什麼能講職涯？</strong><span class="desc">10分鐘 · 故事引子</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342740" target="_blank" rel="noopener">別把《職涯》經營得如此慘澹，好嗎？</a>
+            <p><span class="tag">fanshome</span>開場破題：職涯不是「找到工作」就結束，而是一輩子的經營。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344895" target="_blank" rel="noopener">職涯勝出｜找一句話，可以持續鞭策你前進的力量</a>
+            <p><span class="tag">fanshome</span>木匠父親的「量七次才下刀」，就是講者持續27年的那句話。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s1" class="fold" ><summary><span class="num">01</span><span><strong>第一站｜求職勝出：從履歷到面試</strong><span class="desc">20分鐘 · 工具交付：自傳、自我介紹、面試緊張</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/interview_job_skill" target="_blank" rel="noopener">面試前先搞懂你自己！3個關鍵步驟讓你不再瞎投履歷</a>
+            <p><span class="tag">guide</span>先釐清自己是誰，再動筆寫履歷。對應講座「申論題思維」。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344523" target="_blank" rel="noopener">如何寫出含金量高的自傳？附案例</a>
+            <p><span class="tag">fanshome</span>「問題解決敘事法」：不是列經歷，是講你發現什麼問題→怎麼解決→學到什麼。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=345349" target="_blank" rel="noopener">履歷上如何展現：你面對問題、解決問題的態度？</a>
+            <p><span class="tag">fanshome</span>把「木匠之子」的成長背景轉化為解決問題的態度證據。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344696" target="_blank" rel="noopener">怎樣自我介紹，可以讓人印象深刻？</a>
+            <p><span class="tag">fanshome</span>「3H公式」：Head（專業）、Heart（熱情）、Hand（行動）。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342021" target="_blank" rel="noopener">求職勝出｜面試時，如何與緊張共處，穩定發揮日常實力？</a>
+            <p><span class="tag">fanshome</span>緊張不是敵人，是身體在幫你準備。認知重構實作法。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=345443" target="_blank" rel="noopener">『視訊』面試，擊敗對手的小技巧</a>
+            <p><span class="tag">fanshome</span>線上面試的場景設定、眼神接觸與設備檢查清單。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/intership_interview_skills" target="_blank" rel="noopener">收到實習邀請函該怎麼回？這樣做才會讓主管秒錄取你！</a>
+            <p><span class="tag">guide</span>實習邀約的回覆禮儀與加分細節，展現職場成熟度。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <span style="font-weight:600;color:var(--primary);display:block;margin-bottom:4px;">QA職缺彩蛋：CQE 客戶品質工程師</span>
+            <p>需要多益650分以上，能跟客戶英文應對。適合外語系、管理系學生跨領域進科技業。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s2" class="fold" ><summary><span class="num">02</span><span><strong>第二站｜第一份工作怎麼選？大企業、小公司、研究所？</strong><span class="desc">20分鐘 · 工具交付：職涯金三角、碩士甄選</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342091" target="_blank" rel="noopener">職人觀點｜我該去大企業，還是找一家有前途的小公司？</a>
+            <p><span class="tag">fanshome</span>大企業vs小公司的「能力養成對照表」。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/Big_corporations_small_companies" target="_blank" rel="noopener">大公司還是小公司？一篇搞懂優缺點差在哪！</a>
+            <p><span class="tag">guide</span>系統化比較：制度、學習曲線、升遷速度、視野格局。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342551" target="_blank" rel="noopener">走的漂亮｜考慮年後辭職，你真的該跟進嗎？</a>
+            <p><span class="tag">fanshome</span>離職決策的「職涯金三角」：個人、資料、環境。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/career-prospects/Workplace_skill_Mentor" target="_blank" rel="noopener">職場不確定時代，該離開還是留下？</a>
+            <p><span class="tag">guide</span>景氣波動中的決策框架：是環境問題，還是成長停滯？</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342976" target="_blank" rel="noopener">一份工作勉強待上1年？抱歉，一刻都待不下去！</a>
+            <p><span class="tag">fanshome</span>「待滿一年」的迷思拆解：什麼時候該果斷離開。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/career-prospects/Regret_changing_jobs" target="_blank" rel="noopener">跳槽不適應想回鍋？3 步驟診斷你該不該回老東家</a>
+            <p><span class="tag">guide</span>回鍋的利弊評估：是懷舊，還是真的適合？</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343111" target="_blank" rel="noopener">缺工大浪潮｜走，帶著熱情，轉職去！</a>
+            <p><span class="tag">fanshome</span>轉職不是逃避，是帶著累積的熱情與能力遷徙。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=346054" target="_blank" rel="noopener">研究所碩士甄選，我該如何準備？</a>
+            <p><span class="tag">university</span>碩士甄選的「準備時間軸」與書審面試策略。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=346188" target="_blank" rel="noopener">誤入叢林的小兔｜為何台大文組碩士畢業月薪34K？</a>
+            <p><span class="tag">university</span>學歷與薪資的迷思：研究所不是萬靈丹，關鍵是「能力對接」。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=345005" target="_blank" rel="noopener">學校與職場之間的鴻溝，你跨越了嗎？（上篇）</a>
+            <p><span class="tag">university</span>從學生思維轉換為職場思維的三道門檻。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <span style="font-weight:600;color:var(--primary);display:block;margin-bottom:4px;">QA職缺彩蛋：QS 品質系統工程師</span>
+            <p>QA的「內部律師」，負責維護ISO系統。未來可考ISO/OS證照，適合喜歡條理、文書能力強的學生，各科系皆可。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s3" class="fold" ><summary><span class="num">03</span><span><strong>第三站｜職場前三年：新人茫然 → 靠譜職場人</strong><span class="desc">25分鐘 · 工具交付：三大策略、閉環公式、職場同心圓</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/Career_Mentor" target="_blank" rel="noopener">職場新鮮人指南：找對人、練實力、累積績效的三步法</a>
+            <p><span class="tag">guide</span>新人入職的三個錨點：導師、技能、可見成果。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=346368" target="_blank" rel="noopener">新進人員，如何解決職場茫然：石頭哥的三大策略</a>
+            <p><span class="tag">fanshome</span>找導師、訂小勝、建系統。茫然不是沒方向，是沒有最小行動。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/Workplace_Skill_Upgrade_Guide" target="_blank" rel="noopener">從新人到老鳥，最先要練好的，就是職場適應力</a>
+            <p><span class="tag">guide</span>適應力不是忍耐，是主動調整節奏、理解潛規則、建立信任帳戶。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344011" target="_blank" rel="noopener">當新人，讓你辦事也靠譜的技巧</a>
+            <p><span class="tag">fanshome</span>「閉環公式」：收到任務→確認理解→執行→回報結果→檢討改進。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344287" target="_blank" rel="noopener">職涯勝出｜輕鬆適應職場，做好每一件事情的方法</a>
+            <p><span class="tag">fanshome</span>把「做好」拆解為：釐清期待、設定檢查點、主動回報。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/Workplace_Skill" target="_blank" rel="noopener">在職場上，如何展現協同作業能力？</a>
+            <p><span class="tag">guide</span>跨部門協作的三個可觀察行為：主動對齊、共享資訊、承擔邊界。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342348" target="_blank" rel="noopener">職場上，有些話「不該說」，你知道嗎？</a>
+            <p><span class="tag">fanshome</span>新人常踩的溝通地雷：抱怨、推諉、過度承諾。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343429" target="_blank" rel="noopener">職涯勝出｜職場常犯的「程序」錯誤，你也常如此嗎？</a>
+            <p><span class="tag">fanshome</span>不是能力不足，是流程意識不足：SOP思維與異常處理。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343616" target="_blank" rel="noopener">職涯勝出｜你是個會解決問題的職場人嗎？</a>
+            <p><span class="tag">fanshome</span>問題解決者的四個特徵：定義問題、拆解假設、驗證方案、預防再發。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343942" target="_blank" rel="noopener">其實你早該明白，在職涯發展中要功成名就，脫離不了『職場的同心圓』</a>
+            <p><span class="tag">fanshome</span>核心（專業）、第二圈（協作）、第三圈（視野）。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/growing_up_Leadership" target="_blank" rel="noopener">表現不錯卻卡在升遷？用「冰山模型」看出你是否已經具備管理</a>
+            <p><span class="tag">guide</span>水面下看不見的能力：情緒管理、系統思考、影響力。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/job-hunting/Career_growlup_supervisor" target="_blank" rel="noopener">別只看薪水！跟對主管，職涯價值才會翻倍</a>
+            <p><span class="tag">guide</span>判斷好主管的三個指標：願意教、敢授權、會護短。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <span style="font-weight:600;color:var(--primary);display:block;margin-bottom:4px;">QA職缺彩蛋：PQE 製程品質工程師 & NPQE 新產品品質工程師</span>
+            <p>PQE適合工科背景，要懂製程與數據分析；NPQE適合喜歡變化、具專案管理思維的學生。加分條件：統計基礎、六標準差、PMP。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s4" class="fold" ><summary><span class="num">04</span><span><strong>第四站｜職涯中期的動力與倦怠：心累了怎麼辦？</strong><span class="desc">20分鐘 · 工具交付：在職離職判斷、心累三招、課題分離</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344469" target="_blank" rel="noopener">職涯勝出｜缺乏動力時，你該如何重獲動力</a>
+            <p><span class="tag">fanshome</span>動力不是等來的，是設計來的：微目標、即時回饋、意義連結。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=346981" target="_blank" rel="noopener">你心累了嗎？教你3招，讓你擊潰職場的隱形殺手</a>
+            <p><span class="tag">fanshome</span>心累三招：微習慣充電、邊界管理、意義重連。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=342880" target="_blank" rel="noopener">不想努力了......「在職離職」，這適合你嗎？</a>
+            <p><span class="tag">fanshome</span>「在職離職」的判斷矩陣：是環境問題？能量問題？還是價值問題？</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343225" target="_blank" rel="noopener">職涯勝出｜如何才能讓你的職涯，無懼於裁員風波？</a>
+            <p><span class="tag">fanshome</span>抗裁員的「職涯免疫系統」：可遷移技能、外部網絡、財務緩衝。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=343329" target="_blank" rel="noopener">職涯勝出｜不在頂尖企業，沒有好商品，就沒有好業績嗎？</a>
+            <p><span class="tag">fanshome</span>平台不是一切，個人品牌與解決問題的能力才是長期資產。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=347033" target="_blank" rel="noopener">職場上，碰到超討厭的人，我要怎麼跟他共處啊？</a>
+            <p><span class="tag">fanshome</span>與討厭的人共處的「課題分離法」：區分「他的事」與「我的事」。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://guide.1111.com.tw/article/career-prospects/career_leadership" target="_blank" rel="noopener">在職場中扮演什麼角色？3 種領導模式幫你找到答案</a>
+            <p><span class="tag">guide</span>即使不是主管，也能選擇「專家型、協調型、願景型」領導角色。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <span style="font-weight:600;color:var(--primary);display:block;margin-bottom:4px;">QA職缺彩蛋：SQM 供應商品質工程師</span>
+            <p>QA的「外交官」，管理供應鏈品質。適合喜歡往外跑、談判、有商業頭腦的學生。工管、供應鏈管理背景尤佳。加分：SCOR、ISO/TS知識。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s5" class="fold" ><summary><span class="num">05</span><span><strong>第五站｜AI世代與長期職涯：56歲看未來</strong><span class="desc">15分鐘 · 工具交付：人機協作、斜槓T型、SoWhat/WhySo</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=FANS&id=344140" target="_blank" rel="noopener">職涯勝出｜AI世代，你該擔心，還是欣喜它的到來？</a>
+            <p><span class="tag">fanshome</span>人機協作思維：AI做資訊處理，人做價值判斷與意義建構。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=345548" target="_blank" rel="noopener">微習慣｜只要三個步驟，你再也不會計畫只是計畫</a>
+            <p><span class="tag">university</span>56歲讀DBA的秘訣：不是大計畫，是每天15分鐘的微習慣。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=346247" target="_blank" rel="noopener">如何當個快樂的『斜槓』，槓出你的精采人生？</a>
+            <p><span class="tag">university</span>斜槓的「T型人才」模型：一項專精深，多項涉獵廣。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=346365" target="_blank" rel="noopener">邏輯思考力｜So What與Why So的搭配運用</a>
+            <p><span class="tag">university</span>雙向追問法：So What（那又如何）往上拔高；Why So（為何如此）往下深挖。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <a href="https://www.1111.com.tw/1000w/fanshome/discussTopic.asp?cat=University&id=346380" target="_blank" rel="noopener">職涯中，你需要哪三種貴人？</a>
+            <p><span class="tag">university</span>導師、盟友、敲門人。56歲還在累積人脈，因為職涯是馬拉松。</p>
+          </div>
+        </div>
+        <div class="article-item">
+
+          <div class="article-content">
+            <span style="font-weight:600;color:var(--primary);display:block;margin-bottom:4px;">QA職缺彩蛋：QA Lab 實驗室品質工程師</span>
+            <p>QA的「科學家」，操作精密儀器、做失效分析。適合化材、機械、電機背景，喜歡動手做實驗的學生。加分：實驗室認證、材料分析技能。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </details>
+<details id="s6" class="fold" ><summary><span class="num">06</span><span><strong>附錄｜科技業 QA 六大職缺導覽總表</strong><span class="desc">講座彩蛋一次收藏</span></span></summary><div class="station-body">
+      <div class="article-list">
+        <p style="font-size:1rem;color:var(--muted);margin-bottom:12px;">以下為講座中提到的六大品質工程師職缺，包含適合科系與加分條件，供同學對照自身背景參考。</p>
+        <table class="bonus-table">
+          <thead>
+            <tr>
+              <th>職缺名稱</th>
+              <th>縮寫</th>
+              <th>核心能力</th>
+              <th>適合科系</th>
+              <th>加分證照 / 條件</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>客戶品質工程師</td>
+              <td>CQE</td>
+              <td>英文應對、客戶溝通、問題協調</td>
+              <td>外語、管理、商管、應外</td>
+              <td>多益650+、簡報能力</td>
+            </tr>
+            <tr>
+              <td>品質系統工程師</td>
+              <td>QS</td>
+              <td>條文理解、系統維護、稽核應對</td>
+              <td>各科系皆可</td>
+              <td>ISO 9001、ISO 14001、內部稽核員</td>
+            </tr>
+            <tr>
+              <td>製程品質工程師</td>
+              <td>PQE</td>
+              <td>製程理解、數據分析、異常排除</td>
+              <td>機械、化材、工管、電機</td>
+              <td>統計基礎、六標準差綠帶</td>
+            </tr>
+            <tr>
+              <td>新產品品質工程師</td>
+              <td>NPQE</td>
+              <td>專案管理、跨部門協調、風險評估</td>
+              <td>工管、電機、資工</td>
+              <td>PMP、NPI流程、FMEA</td>
+            </tr>
+            <tr>
+              <td>供應商品質工程師</td>
+              <td>SQM</td>
+              <td>供應鏈管理、談判、現場稽核</td>
+              <td>工管、供應鏈、商管</td>
+              <td>SCOR、ISO/TS、駕照（需出差）</td>
+            </tr>
+            <tr>
+              <td>實驗室品質工程師</td>
+              <td>QA Lab</td>
+              <td>儀器操作、失效分析、報告撰寫</td>
+              <td>化材、機械、電機</td>
+              <td>實驗室認證（TAF）、材料分析</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </details>
+</section><section class="block example"><h2>木匠之子的品管路</h2><p>元智大學真人圖書館講座。講者為品管資深部門主管，具 27 年科技業現場經驗。</p><div class="flex"><a href="https://www.threads.com/@iistone_1">與石頭哥聊聊 ↗</a><a href="https://whocare-lab.github.io/half_book_true_story/half_book_true_story.html">原版地圖 ↗</a></div></section></main>
+<a class="backtop" href="#top" aria-label="回頂端" hidden>↑</a>
+<footer class="foot"><a href="https://whocare-lab.github.io/animation-lab/toolbox/">← 回工具箱</a><a href="https://vocus.cc/user/@iiStone">作者　石頭哥 ↗</a><a href="#top">回頂端 ↑</a><div class="license">專欄原文見 1111 人力銀行。此專案未附獨立 LICENSE。</div></footer>
+</div><dialog aria-label="手動複製"><strong>請選取下方文字，手動複製</strong><textarea readonly aria-label="複製內容"></textarea><form method="dialog"><button class="btn">關閉</button></form></dialog>
+<script>
+const $ = s => document.querySelector(s);
+const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+document.addEventListener('click',async e=>{
+ const btn=e.target.closest('[data-copy]');
+ if(!btn) return;
+ const value=btn.dataset.copy==='csv'?Array.from($('#dataTable').rows,r=>Array.from(r.cells,c=>c.textContent.trim()).join(',')).join('\n'):document.getElementById(btn.dataset.copy).textContent;
+ try {await navigator.clipboard.writeText(value)}
+ catch {
+   const tmp=document.createElement('textarea');
+   tmp.style.cssText='position:fixed;top:0;left:0;opacity:0';tmp.value=value;document.body.append(tmp);tmp.select();
+   let ok=false;try{ok=document.execCommand('copy')}catch{}tmp.remove();btn.focus({preventScroll:true});
+   if(!ok){$('dialog textarea').value=value;$('dialog').showModal();$('dialog textarea').select();return}
+ }
+ btn.dataset.original??=btn.innerHTML;
+ btn.textContent='已複製';btn.classList.add('done');
+ clearTimeout(btn.timer);btn.timer=setTimeout(()=>{btn.innerHTML=btn.dataset.original;btn.classList.remove('done')},2000);
+});
+document.querySelectorAll('[data-jump]').forEach(a=>a.onclick=e=>{
+ let t=document.querySelector(a.hash);
+ t.open=true;
+ if(location.hash===a.hash)t.scrollIntoView();
+});
+function reveal(){
+ if(!location.hash)return;
+ let el=document.getElementById(decodeURIComponent(location.hash.slice(1)));
+ if(el?.matches('details')){el.open=true;el.scrollIntoView()}
+}
+window.addEventListener('hashchange',reveal);reveal();
+const art=$('.moving');
+if(art){
+ art.addEventListener('pointermove',e=>{
+  if(reduced.matches||e.pointerType!=='mouse')return;
+  const r=art.getBoundingClientRect();
+  art.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*22+'deg');
+  art.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*16+'deg')
+ });
+ art.onpointerleave=()=>{art.style.removeProperty('--rx');art.style.removeProperty('--ry')};
+}
+const topLink=$('.backtop');
+function showTop(){topLink.hidden=window.scrollY<innerHeight}
+showTop();window.addEventListener('scroll',showTop,{passive:true});
+
+
+</script></body></html>
